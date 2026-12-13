@@ -1,0 +1,9 @@
+*.exe
+*.obj
+*.pdb
+*.ilk
+Debug/
+Release/
+x64/
+.vs/
+time_scores_*.txt
